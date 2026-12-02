@@ -2,7 +2,6 @@
 Program Name: Rectangle Calculations in C++ (RCC)
 Author: Ezekiel Arteaga-Lopez
 Date: September 1, 2026
-Professor: Maria Tabaoda-Gonzalez
 Description: This program calculates the volume and surface area of a rectangular solid.
 */
 
